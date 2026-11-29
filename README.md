@@ -32,7 +32,7 @@
 
 <a href="https://github.com/Nzsqh/Syne-Visualizer"><img src="https://raw.githubusercontent.com/Nzsqh/Syne-Visualizer/main/docs/demo.gif" alt="Syne Visualizer"></a>
 
-A Spotify-connected live wallpaper: audio visualizer, synced lyrics that light up word by word, and AI-learned timing.
+A live wallpaper for Spotify & Deezer: audio visualizer, synced lyrics that light up word by word, and AI-learned timing.
 
 `Python` `JavaScript` `HTML` `PyTorch`
 
@@ -84,7 +84,7 @@ Animations made only with characters: a rose blooming from a letter, a drop of w
 
 | Projet | Ce que ça fait |
 | --- | --- |
-| [🎧 Syne Visualizer](https://github.com/Nzsqh/Syne-Visualizer) | Fond d'écran animé connecté à Spotify : visualiseur audio, paroles synchronisées mot par mot, synchro apprise par IA |
+| [🎧 Syne Visualizer](https://github.com/Nzsqh/Syne-Visualizer) | Fond d'écran animé pour Spotify et Deezer : visualiseur audio, paroles synchronisées mot par mot, synchro apprise par IA |
 | [🍒 MineBerry BedWars Overlay](https://github.com/Nzsqh/Mineberry-Overlay) | Les stats BedWars de tes adversaires par-dessus ton jeu, avec un serveur de confiance communautaire et un bot Discord |
 | [🧊 ASCII 3D in Python](https://github.com/Nzsqh/Ascii-3D-Python) | Des animations faites uniquement de caractères, dont plusieurs en 3D par ray-marching |
 
